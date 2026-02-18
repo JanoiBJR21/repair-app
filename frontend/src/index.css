@@ -1,0 +1,3 @@
+/* ล้างค่าเริ่มต้นให้สะอาด */
+* { box-sizing: border-box; }
+body { margin: 0; padding: 0; }
