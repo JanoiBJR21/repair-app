@@ -1,0 +1,103 @@
+:root {
+  --white: #ffffff;
+  --blue: #007bff;
+  --green: #28a745;
+  --red: #dc3545;
+  --bg: #f8f9fa;
+}
+
+body {
+  background-color: var(--bg);
+  font-family: 'Prompt', sans-serif;
+  margin: 0;
+}
+
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 25px;
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h2,
+h3 {
+  color: var(--blue);
+  text-align: center;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+  margin-top: 10px;
+}
+
+.btn-blue {
+  background: var(--blue);
+  color: white;
+}
+
+.btn-green {
+  background: var(--green);
+  color: white;
+}
+
+.btn-red {
+  background: var(--red);
+  color: white;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+}
+
+.card {
+  border-left: 8px solid var(--blue);
+  padding: 15px;
+  margin-top: 15px;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.text-pending {
+  color: var(--red);
+  font-weight: bold;
+}
+
+.text-process {
+  color: var(--blue);
+  font-weight: bold;
+}
+
+.text-success {
+  color: var(--green);
+  font-weight: bold;
+}
